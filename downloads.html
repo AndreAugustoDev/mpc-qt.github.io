@@ -57,31 +57,72 @@
           <div class="card">
             <dt>
               <svg class="icon" aria-hidden="true">
+                <use href="assets/icons.svg#releases" />
+              </svg> Releases
+            </dt>
+            <dd>
+              <div class="dl-grid">
+                <a class="dl-btn" href="https://github.com/mpc-qt/mpc-qt/releases/latest">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="assets/icons.svg#downloads" />
+                  </svg>
+                  <span class="dl-btn-text">
+                    <span class="dl-btn-title">Get latest release</span>
+                    <span class="dl-btn-meta">Files, source &amp; release notes · GitHub</span>
+                  </span>
+                </a>
+                <a class="dl-btn" href="https://github.com/mpc-qt/mpc-qt/releases">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="assets/icons.svg#releases" />
+                  </svg>
+                  <span class="dl-btn-text">
+                    <span class="dl-btn-title">All releases</span>
+                    <span class="dl-btn-meta">Changelog · GitHub</span>
+                  </span>
+                </a>
+              </div>
+            </dd>
+          </div>
+          <div class="card">
+            <dt>
+              <svg class="icon" aria-hidden="true">
                 <use href="assets/icons.svg#win" />
               </svg> Windows
             </dt>
             <dd>
               <div class="dl-grid">
-                <a class="dl-btn"
-                  href="https://github.com/mpc-qt/mpc-qt/releases/latest/download/mpc-qt-win-x64-26.07-installer.exe">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="assets/icons.svg#installer" />
-                  </svg>
-                  <span class="dl-btn-text">
-                    <span class="dl-btn-title">Installer</span>
-                    <span class="dl-btn-meta"><span class="arch-primary">x64</span> · .exe</span>
-                  </span>
-                </a>
-                <a class="dl-btn"
-                  href="https://github.com/mpc-qt/mpc-qt/releases/latest/download/mpc-qt-win-x64-26.07.zip">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="assets/icons.svg#zip" />
-                  </svg>
-                  <span class="dl-btn-text">
-                    <span class="dl-btn-title">Portable</span>
-                    <span class="dl-btn-meta"><span class="arch-primary">x64</span> · .zip</span>
-                  </span>
-                </a>
+                <div class="dl-stack">
+                  <div class="dl-stack-title">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/icons.svg#installer" />
+                    </svg>
+                    <span>Installer</span>
+                    <span>·</span>
+                    <span class="dl-stack-meta">.exe</span>
+                  </div>
+                  <div class="dl-grid--compact">
+                    <a class="dl-btn"
+                      href="https://github.com/mpc-qt/mpc-qt/releases/latest/download/mpc-qt-win-x64-26.07-installer.exe">
+                      <span class="dl-btn-title"><span class="arch-primary">x64</span></span>
+                    </a>
+                  </div>
+                </div>
+                <div class="dl-stack">
+                  <div class="dl-stack-title">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/icons.svg#zip" />
+                    </svg>
+                    <span>Portable</span>
+                    <span>·</span>
+                    <span class="dl-stack-meta">.zip</span>
+                  </div>
+                  <div class="dl-grid--compact">
+                    <a class="dl-btn"
+                      href="https://github.com/mpc-qt/mpc-qt/releases/latest/download/mpc-qt-win-x64-26.07.zip">
+                      <span class="dl-btn-title"><span class="arch-primary">x64</span></span>
+                    </a>
+                  </div>
+                </div>
               </div>
             </dd>
           </div>
@@ -93,44 +134,77 @@
             </dt>
             <dd>
               <div class="dl-grid">
-                <a class="dl-btn" href="https://flathub.org/en/apps/io.github.mpc_qt.mpc-qt">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="assets/icons.svg#flatpak" />
-                  </svg>
-                  <span class="dl-btn-text">
-                    <span class="dl-btn-title">Flatpak</span>
-                    <span class="dl-btn-meta">Flathub</span>
-                  </span>
-                </a>
-                <a class="dl-btn"
-                  href="https://github.com/mpc-qt/mpc-qt/releases/latest/download/mpc-qt-linux-x64-26.07.AppImage">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="assets/icons.svg#appimage" />
-                  </svg>
-                  <span class="dl-btn-text">
-                    <span class="dl-btn-title">AppImage</span>
-                    <span class="dl-btn-meta">x64 · .AppImage</span>
-                  </span>
-                </a>
-                <a class="dl-btn"
-                  href="https://github.com/mpc-qt/mpc-qt/releases/latest/download/mpc-qt-linux-x64-26.07.zip">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="assets/icons.svg#exec" />
-                  </svg>
-                  <span class="dl-btn-text">
-                    <span class="dl-btn-title">Executable only</span>
-                    <span class="dl-btn-meta">x64 · .zip</span>
-                  </span>
-                </a>
+                <div class="dl-stack">
+                  <div class="dl-stack-title">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/icons.svg#flatpak" />
+                    </svg>
+                    <span>Flatpak</span>
+                    <span>·</span>
+                    <span class="dl-stack-meta">Flathub</span>
+                  </div>
+                  <div class="dl-grid--compact">
+                    <a class="dl-btn" href="https://flathub.org/en/apps/io.github.mpc_qt.mpc-qt">
+                      <span class="dl-btn-title"><span class="arch-primary">x64</span></span>
+                    </a>
+                    <a class="dl-btn" href="https://flathub.org/en/apps/io.github.mpc_qt.mpc-qt">
+                      <span class="dl-btn-title">ARM64</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="dl-stack">
+                  <div class="dl-stack-title">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/icons.svg#appimage" />
+                    </svg>
+                    <span>AppImage</span>
+                    <span>·</span>
+                    <span class="dl-stack-meta">.AppImage</span>
+                  </div>
+                  <div class="dl-grid--compact">
+                    <a class="dl-btn"
+                      href="https://github.com/mpc-qt/mpc-qt/releases/latest/download/mpc-qt-linux-x64-26.07.AppImage">
+                      <span class="dl-btn-title"><span class="arch-primary">x64</span></span>
+                    </a>
+                  </div>
+                </div>
               </div>
-              <div class="dl-extra">
-                <a class="dl-btn dl-btn--subtle"
-                  href="https://github.com/mpc-qt/mpc-qt/releases/latest/download/mpc-qt-linux-x64-debug_symbols-26.07.zip">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="assets/icons.svg#debug" />
-                  </svg>
-                  <span class="dl-btn-title">Debugging symbols</span>
-                </a>
+              <div class="dl-stack">
+                <div class="dl-stack-split">
+                  <div class="dl-stack-col">
+                    <div class="dl-stack-title">
+                      <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons.svg#exec" />
+                      </svg>
+                      <span>Executable only</span>
+                      <span>·</span>
+                      <span class="dl-stack-meta">.zip</span>
+                    </div>
+                    <div class="dl-grid--compact">
+                      <a class="dl-btn"
+                        href="https://github.com/mpc-qt/mpc-qt/releases/latest/download/mpc-qt-linux-x64-26.07.zip">
+                        <span class="dl-btn-title"><span class="arch-primary">x64</span></span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="dl-stack-col">
+                    <div class="dl-stack-title">
+                      <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons.svg#debug" />
+                      </svg>
+                      <span>Debugging symbols</span>
+                      <span>·</span>
+                      <span class="dl-stack-meta">.zip</span>
+                    </div>
+                    <div class="dl-grid--compact">
+                      <a class="dl-btn dl-btn--subtle"
+                        href="https://github.com/mpc-qt/mpc-qt/releases/latest/download/mpc-qt-linux-x64-debug_symbols-26.07.zip">
+                        <span class="dl-btn-title"><span class="arch-primary">x64</span></span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <p class="dl-stack-note">Use debugging symbols alongside the executable for stacktraces.</p>
               </div>
             </dd>
           </div>
@@ -142,7 +216,7 @@
               <source media="(max-width: 600px)"
                 srcset="https://repology.org/badge/vertical-allrepos/mpc-qt.svg?columns=1">
               <img id="repology-badge" src="https://repology.org/badge/vertical-allrepos/mpc-qt.svg?columns=3"
-                alt="Packaging status" loading="lazy">
+                alt="Packaging status">
             </picture>
           </a>
         </div>
@@ -166,48 +240,46 @@
             </dt>
             <dd>
               <div class="dl-grid">
-                <a class="dl-btn"
-                  href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-win-x64-continuous-installer.exe">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="assets/icons.svg#installer" />
-                  </svg>
-                  <span class="dl-btn-text">
-                    <span class="dl-btn-title">Installer</span>
-                    <span class="dl-btn-meta"><span class="arch-primary">x64</span> · .exe</span>
-                  </span>
-                </a>
-                <a class="dl-btn"
-                  href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-win-x64-continuous.zip">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="assets/icons.svg#zip" />
-                  </svg>
-                  <span class="dl-btn-text">
-                    <span class="dl-btn-title">Portable</span>
-                    <span class="dl-btn-meta"><span class="arch-primary">x64</span> · .zip</span>
-                  </span>
-                </a>
-              </div>
-              <div class="dl-grid">
-                <a class="dl-btn"
-                  href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-win-arm64-continuous-installer.exe">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="assets/icons.svg#installer" />
-                  </svg>
-                  <span class="dl-btn-text">
-                    <span class="dl-btn-title">Installer</span>
-                    <span class="dl-btn-meta">ARM64 · .exe</span>
-                  </span>
-                </a>
-                <a class="dl-btn"
-                  href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-win-arm64-continuous.zip">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="assets/icons.svg#zip" />
-                  </svg>
-                  <span class="dl-btn-text">
-                    <span class="dl-btn-title">Portable</span>
-                    <span class="dl-btn-meta">ARM64 · .zip</span>
-                  </span>
-                </a>
+                <div class="dl-stack">
+                  <div class="dl-stack-title">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/icons.svg#installer" />
+                    </svg>
+                    <span>Installer</span>
+                    <span>·</span>
+                    <span class="dl-stack-meta">.exe</span>
+                  </div>
+                  <div class="dl-grid--compact">
+                    <a class="dl-btn"
+                      href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-win-x64-continuous-installer.exe">
+                      <span class="dl-btn-title"><span class="arch-primary">x64</span></span>
+                    </a>
+                    <a class="dl-btn"
+                      href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-win-arm64-continuous-installer.exe">
+                      <span class="dl-btn-title">ARM64</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="dl-stack">
+                  <div class="dl-stack-title">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/icons.svg#zip" />
+                    </svg>
+                    <span>Portable</span>
+                    <span>·</span>
+                    <span class="dl-stack-meta">.zip</span>
+                  </div>
+                  <div class="dl-grid--compact">
+                    <a class="dl-btn"
+                      href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-win-x64-continuous.zip">
+                      <span class="dl-btn-title"><span class="arch-primary">x64</span></span>
+                    </a>
+                    <a class="dl-btn"
+                      href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-win-arm64-continuous.zip">
+                      <span class="dl-btn-title">ARM64</span>
+                    </a>
+                  </div>
+                </div>
               </div>
             </dd>
           </div>
@@ -219,45 +291,75 @@
             </dt>
             <dd>
               <div class="dl-grid">
-                <a class="dl-btn"
-                  href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-linux-x64-continuous.flatpak">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="assets/icons.svg#flatpak" />
-                  </svg>
-                  <span class="dl-btn-text">
-                    <span class="dl-btn-title">Flatpak</span>
-                    <span class="dl-btn-meta">x64 · .flatpak</span>
-                  </span>
-                </a>
-                <a class="dl-btn"
-                  href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-linux-x64-continuous.AppImage">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="assets/icons.svg#appimage" />
-                  </svg>
-                  <span class="dl-btn-text">
-                    <span class="dl-btn-title">AppImage</span>
-                    <span class="dl-btn-meta">x64 · .AppImage</span>
-                  </span>
-                </a>
-                <a class="dl-btn"
-                  href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-linux-x64-continuous.zip">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="assets/icons.svg#exec" />
-                  </svg>
-                  <span class="dl-btn-text">
-                    <span class="dl-btn-title">Executable only</span>
-                    <span class="dl-btn-meta">x64 · .zip</span>
-                  </span>
-                </a>
+                <div class="dl-stack">
+                  <div class="dl-stack-title">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/icons.svg#flatpak" />
+                    </svg>
+                    <span>Flatpak</span>
+                    <span>·</span>
+                    <span class="dl-stack-meta">.flatpak</span>
+                  </div>
+                  <div class="dl-grid--compact">
+                    <a class="dl-btn"
+                      href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-linux-x64-continuous.flatpak">
+                      <span class="dl-btn-title"><span class="arch-primary">x64</span></span>
+                    </a>
+                  </div>
+                </div>
+                <div class="dl-stack">
+                  <div class="dl-stack-title">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/icons.svg#appimage" />
+                    </svg>
+                    <span>AppImage</span>
+                    <span>·</span>
+                    <span class="dl-stack-meta">.AppImage</span>
+                  </div>
+                  <div class="dl-grid--compact">
+                    <a class="dl-btn"
+                      href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-linux-x64-continuous.AppImage">
+                      <span class="dl-btn-title"><span class="arch-primary">x64</span></span>
+                    </a>
+                  </div>
+                </div>
               </div>
-              <div class="dl-extra">
-                <a class="dl-btn dl-btn--subtle"
-                  href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-linux-x64-debug_symbols-continuous.zip">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="assets/icons.svg#debug" />
-                  </svg>
-                  <span class="dl-btn-title">Debugging symbols</span>
-                </a>
+              <div class="dl-stack">
+                <div class="dl-stack-split">
+                  <div class="dl-stack-col">
+                    <div class="dl-stack-title">
+                      <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons.svg#exec" />
+                      </svg>
+                      <span>Executable only</span>
+                      <span>·</span>
+                      <span class="dl-stack-meta">.zip</span>
+                    </div>
+                    <div class="dl-grid--compact">
+                      <a class="dl-btn"
+                        href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-linux-x64-continuous.zip">
+                        <span class="dl-btn-title"><span class="arch-primary">x64</span></span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="dl-stack-col">
+                    <div class="dl-stack-title">
+                      <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons.svg#debug" />
+                      </svg>
+                      <span>Debugging symbols</span>
+                      <span>·</span>
+                      <span class="dl-stack-meta">.zip</span>
+                    </div>
+                    <div class="dl-grid--compact">
+                      <a class="dl-btn dl-btn--subtle"
+                        href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-linux-x64-debug_symbols-continuous.zip">
+                        <span class="dl-btn-title"><span class="arch-primary">x64</span></span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <p class="dl-stack-note">Use debugging symbols alongside the executable for stacktraces.</p>
               </div>
             </dd>
           </div>
@@ -268,17 +370,21 @@
               </svg> macOS
             </dt>
             <dd>
-              <div class="dl-grid">
-                <a class="dl-btn"
-                  href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-macos-arm64-continuous.zip">
+              <div class="dl-stack">
+                <div class="dl-stack-title">
                   <svg class="icon" aria-hidden="true">
                     <use href="assets/icons.svg#installer" />
                   </svg>
-                  <span class="dl-btn-text">
-                    <span class="dl-btn-title">App bundle</span>
-                    <span class="dl-btn-meta">ARM64 · .zip</span>
-                  </span>
-                </a>
+                  <span>App bundle</span>
+                  <span>·</span>
+                  <span class="dl-stack-meta">.zip</span>
+                </div>
+                <div class="dl-grid--compact">
+                  <a class="dl-btn"
+                    href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-macos-arm64-continuous.zip">
+                    <span class="dl-btn-title">ARM64</span>
+                  </a>
+                </div>
               </div>
             </dd>
           </div>
@@ -297,13 +403,6 @@
           latest and pre-release software regardless of where it comes from. Compiling instructions are in the git
           repository's README. </p>
         <dl class="cards-list">
-          <div class="card">
-            <dt>Source code (latest release)</dt>
-            <dd>
-              <a
-                href="https://github.com/mpc-qt/mpc-qt/releases/latest">https://github.com/mpc-qt/mpc-qt/releases/latest</a>
-            </dd>
-          </div>
           <div class="card">
             <dt>Git repository</dt>
             <dd>
